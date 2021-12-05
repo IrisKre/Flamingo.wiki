@@ -1,1 +1,1 @@
-Welcome to the Flamingo wiki!
+Tere tulemast Flamingo wikisse!
