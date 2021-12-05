@@ -1,0 +1,4 @@
+# Projekti Flamingo wiki
+Meie lehekülje peamiseks eesmärgiks oli aidata inimestel leida kasulikke materjale 1. semestri ainete kohta, et tudengid läbiksid need edukalt ja ei kukuks kursuselt välja. Meie lehekülg sisaldab Informaatika bakalaureuseõppe 1. semestri kohustuslike aineid toetavaid materjale, mis võiksid kaasa aidata õppimisel. Näiteks võib leida siit enesekontrolliks kasulikke kalkulaatoreid, abistavaid ingliskeelseid kursusi ja muud materjali, mis võiks silmaringi laiendada.
+Meie rühma nimi on Flamingo ja meie tiimiliikmeteks on Iris Kreinin ja Alexis Alliksaar.
+Töö jaotasime ära nii, et Iris tegi pealehe ja lehtede aluspõhja, “Kõrgem matemaatika I” ja “Programmeerimine” lehe, Alexis “Matemaatiline maailmapilt” ning “Arvuti arhitektuur ja riistvara I” lehe ning ka seaDistas ta vahekaardi logo. Vigu parandasime jooksvalt.
